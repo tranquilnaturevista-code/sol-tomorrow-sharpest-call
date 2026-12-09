@@ -8,6 +8,9 @@ The call is one firm sentence with no range and no hedge: crowded
 perp shorts paying negative funding are the fuel, their covering
 into thin offers is the mechanism, and market makers chasing spot
 higher is how that flow reaches the closing price by tomorrow.
+Mechanism note: negative funding makes holding the short costly,
+so covering is forced flow rather than discretionary buying; with
+few resting offers, that forced buying lifts spot quickly.
 """
 
 import os
